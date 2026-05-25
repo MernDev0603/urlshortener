@@ -1,0 +1,17 @@
+app:
+  public-base-url: http://localhost:8080
+  cors-allowed-origins: http://localhost:3000
+
+spring:
+  datasource:
+    url: jdbc:postgresql://127.0.0.1:5432/urlshortener_test
+    username: urlshortener
+    password: urlshortener
+  sql:
+    init:
+      mode: always
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    defer-datasource-initialization: true
+    open-in-view: false
